@@ -8,40 +8,44 @@
 </head>
 <body>
     <div class="page-wrapper">
-        <header class ="site-header">
-            <div class="logo">Полка</div>
+        <header class="site-header">
+            <div class="logo">ПОЛКА</div>
             <nav aria-label="Основная навигация">
                 <ul class="nav-list">
-                    <li><a href="index.html" class="active">Главная</a></li>
-                    <li><a href="catalog.html">Каталог</a></li>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="catalog.html" class="active">Каталог</a></li>
                 </ul>
             </nav>
         </header>
 
-      <main class="site-main">
-            <h1>Учебная библиотека «Полка»</h1>
+        <main class="site-main">
+            <h1>Каталог на эту неделю</h1>
             <p class="intro-text">
-                Короткая выдача между парами: учебники, методички и место, где можно 
-                спокойно дочитать главу до звонка.
+                Три позиции на полке. Их чаще всего спрашивают перед зачётом.
             </p>
 
-            <div class="info-list">
-                <div class="info-row">
-                    <span class="label">Выдача</span>
-                    <span class="value">Пн–Пт · 09:00–17:00 · корпус Б, 2 этаж</span>
-                </div>
-                <div class="info-row">
-                    <span class="label">Срок</span>
-                    <span class="value">Учебник на семестр · методичка на 14 дней</span>
-                </div>
-                <div class="info-row">
-                    <span class="label">Читальный угол</span>
-                    <span class="value">Шесть мест у окна · Wi-Fi · розетки</span>
-                </div>
+            <div class="catalog-list">
+                <article class="book-item">
+                    <div class="book-meta">УЧЕБНИК · 3 ЭКЗ.</div>
+                    <h2 class="book-title">HTML и CSS. Базовый курс</h2>
+                    <p class="book-desc">Семантика, блочная модель, первые макеты.</p>
+                </article>
+
+                <article class="book-item">
+                    <div class="book-meta">МЕТОДИЧКА · 8 ЭКЗ.</div>
+                    <h2 class="book-title">Flexbox на примерах</h2>
+                    <p class="book-desc">Шапка, карточки, подвал у нижней кромки.</p>
+                </article>
+
+                <article class="book-item">
+                    <div class="book-meta">СПРАВОЧНИК · 2 ЭКЗ.</div>
+                    <h2 class="book-title">Git без паники</h2>
+                    <p class="book-desc">Коммит, ветка, push и как читать log.</p>
+                </article>
             </div>
 
-            <div class="action-link">
-                <a href="catalog.html">Открыть каталог</a>
+             <div class="action-link">
+                <a href="index.html">На главную</a>
             </div>
         </main>
 
@@ -50,5 +54,6 @@
             <span>Эталон · вариант 1 · навигация сверху</span>
         </footer>
     </div>
+
 </body>
 </html>
